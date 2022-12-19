@@ -1,4 +1,4 @@
-Welcome to the AirBnb wiki!
+Welcome to the FairBnB wiki!
 
 store = {
   session: {},
